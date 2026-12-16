@@ -1,0 +1,10 @@
+1-2		Ashover Road
+2-3		Bannerman Road
+3-4		Baslow Road
+4-5		Brightside Road
+5-6		Chesterfield Road
+6		Dore Road'
+6-7		East Park Road
+7-8		Ethel Road
+8-9		Evington Drive
+9-10	Evington Lane

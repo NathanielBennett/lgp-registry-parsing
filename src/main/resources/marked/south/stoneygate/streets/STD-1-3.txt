@@ -1,0 +1,8 @@
+1-2		Linton Street
+2		Mervyn Road
+2-3		Normanton Road.
+3-5		Osmaston Road
+5-8		Rowsley Street
+8-9		Sawley Street
+9-11		Staveley Road
+11		Other Electors
