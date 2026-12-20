@@ -2,14 +2,12 @@
 
 set -euo pipefail
 
-# 1. Validate input arguments
 if [ "$#" -lt 1 ]; then
-    echo "Usage: $0 <directory_path> [sheet_name]"
+    echo "Usage: $0 <directory_pat1h> [sheet_name]"
     echo "Example: $0 ./relative/path/to/files \"Sheet2\""
     exit 1
 fi
 
-# Convert relative or absolute path into a clean absolute directory path
 TARGET_DIR="$(cd "$1" 2>/dev/null && pwd)" || {
     echo "Error: Directory '$1' does not exist." >&2
     exit 1
@@ -17,13 +15,11 @@ TARGET_DIR="$(cd "$1" 2>/dev/null && pwd)" || {
 
 SHEET_NAME="${2:-Sheet2}" # Defaults to 'Sheet2' if 2nd argument is omitted
 
-# 2. Check if xlsx2csv is installed
 if ! command -v xlsx2csv &> /dev/null; then
     echo "Error: xlsx2csv is not installed or not in PATH." >&2
     exit 1
 fi
 
-# Enable nullglob so loop handles directories with no matching .xlsx files gracefully
 shopt -s nullglob
 files=("$TARGET_DIR"/*.xlsx)
 
