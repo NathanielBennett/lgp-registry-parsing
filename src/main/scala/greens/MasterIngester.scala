@@ -80,7 +80,7 @@ object MasterIngester extends App {
           street.trim
         }.toOption
       }.mkString(",")
-
+0
     (streets, maxPage)
   }
 }
